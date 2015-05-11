@@ -24,7 +24,7 @@ PGP keys are used as the primary identity, there is no central user database or 
 
 #Basic Client Operation Overview
 
-1. Client application is started and may be accessed using a web-browser at http://127.0.0.1:7755
+1. Client application is started and may be accessed using a web-browser at http://127.0.0.1:5000
 1. If first run is detected then an initial set-up procedure is executed that requires the user to provide their PGP key and passphrase and a chosen display name. The application will create the encrypted local database and encrypt the database key using the users chosen PGP key. This concludes the initial setup.
 1. The user is prompted to select a PGP key and provide the corresponding passphrase to access the application
 1. The 'secret' file is PGP de-crypted and the SQL password is then read and used to decrypt and access the local database.
